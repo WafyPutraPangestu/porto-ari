@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ari Saripudin — Electrical Maintenance Portfolio</title>
+    <meta name="description"
+        content="Portfolio website Ari Saripudin — Electrical Maintenance professional with 6+ years of experience in maintaining and repairing industrial production machines.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+
+<body>
+
+    <!-- ============================== NAVBAR ============================== -->
+    <nav class="navbar" id="navbar">
+        <div class="container" style="display:flex;align-items:center;justify-content:space-between;">
+            <a href="#" class="logo">Ari<span>.</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero" data-i18n="nav_about">About</a></li>
+                <li><a href="#experience" data-i18n="nav_exp">Experience</a></li>
+                <li><a href="#competencies" data-i18n="nav_comp">Competencies</a></li>
+                <li><a href="#certificates" data-i18n="nav_certs">Certificates</a></li>
+                <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+            <div style="display:flex; align-items:center; gap:0.5rem;">
+                <button id="lang-toggle" class="btn btn-outline"
+                    style="padding: 0.4rem 0.6rem; font-size: 0.8rem; font-weight: 600;">
+                    <span id="lang-text">ID</span>
+                </button>
+                <button class="btn btn-ghost mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+                    <i data-lucide="menu" style="width:22px;height:22px;"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================== HERO ================================ -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content" data-animate="fade-right">
+                    <span class="eyebrow" data-i18n="hero_eyebrow">
+                        <i data-lucide="zap" style="width:14px;height:14px;"></i>
+                        Professional Portfolio
+                    </span>
+
+                    <h1>ARI <span class="last-name">SARIPUDIN</span></h1>
+                    <p class="role" data-i18n="hero_role">Electrical Maintenance</p>
+
+                    <p class="lead" data-i18n="hero_lead">
+                        Over 6 years of experience in maintaining and repairing production machines.
+                        Dedicated to troubleshooting &amp; ensuring optimal performance of electrical,
+                        hydraulic, and mechanical systems.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary" data-i18n="hero_btn_contact">
+                            <i data-lucide="send" style="width:16px;height:16px;"></i>
+                            Hubungi Saya
+                        </a>
+                        <a href="#experience" class="btn btn-outline" data-i18n="hero_btn_exp">
+                            <i data-lucide="briefcase" style="width:16px;height:16px;"></i>
+                            Lihat Pengalaman
+                        </a>
+                    </div>
+
+                    <ul class="contact-list">
+                        <li>
+                            <i data-lucide="phone" class="icon"></i>
+                            <span>0859-1875-08492</span>
+                        </li>
+                        <li>
+                            <a href="mailto:arisaripudin14@gmail.com"
+                                style="display:flex;align-items:center;gap:0.5rem;">
+                                <i data-lucide="mail" class="icon"></i>
+                                <span>arisaripudin14@gmail.com</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/ari-saripudin-61a068353?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+                                target="_blank" style="display:flex;align-items:center;gap:0.5rem;">
+                                <i data-lucide="linkedin" class="icon"></i>
+                                <span>linkedin.com/in/ari-saripudin-61a068353</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="hero-photo" data-animate="fade-left">
+                    <img src="images/profile.png" alt="Ari Saripudin — Electrical Maintenance Professional"
+                        loading="eager">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================= COMPANY STRIP =========================== -->
+    <section class="strip">
+        <div class="marquee-wrapper">
+            <div class="marquee-track">
+                <!-- set 1 -->
+                <span class="marquee-item">PT. Powerindo Prima Perkasa</span>
+                <span class="marquee-sep">—</span>
+                <span class="marquee-item">PT. Multi Arta Sekawan</span>
+                <span class="marquee-sep">—</span>
+                <span class="marquee-item">Diamas Group</span>
+                <span class="marquee-sep">—</span>
+                <span class="marquee-item">SMKN 8 Kota Tangerang</span>
+                <span class="marquee-sep">—</span>
+                <!-- set 2 (duplikat untuk seamless loop) -->
+                <span class="marquee-item">PT. Powerindo Prima Perkasa</span>
+                <span class="marquee-sep">—</span>
+                <span class="marquee-item">PT. Multi Arta Sekawan</span>
+                <span class="marquee-sep">—</span>
+                <span class="marquee-item">Diamas Group</span>
+                <span class="marquee-sep">—</span>
+                <span class="marquee-item">SMKN 8 Kota Tangerang</span>
+                <span class="marquee-sep">—</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================ MAIN CONTENT (2-kolom layout) ==================== -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div class="layout-grid">
+
+                <!-- ===== KOLOM KIRI: PENGALAMAN ===== -->
+                <div>
+                    <div class="section-head" data-animate="fade-up">
+                        <span class="eyebrow">
+                            <i data-lucide="briefcase" style="width:14px;height:14px;"></i>
+                            Career
+                        </span>
+                        <h2>Work Experience</h2>
+                        <p>Professional journey in electrical maintenance across leading industrial companies.</p>
+                    </div>
+
+                    <div class="timeline">
+
+                        <!-- Experience 0 -->
+                        <article class="exp-item" data-animate="fade-up">
+                            <div class="exp-header">
+                                <div>
+                                    <h3 class="exp-company">PT TRAFOINDO PRIMA PERKASA</h3>
+                                    <span class="exp-role">Electrical Utility</span>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 1rem;">
+                                    <span class="exp-date">Agu 2026 — Saat Ini</span>
+                                    <i data-lucide="chevron-down" class="exp-toggle-icon"></i>
+                                </div>
+                            </div>
+                            <div class="exp-content">
+                                <ul>
+                                    <li>Perform preventive and corrective maintenance on electrical utility systems and
+                                        equipment.</li>
+                                    <li>Monitor and maintain electrical power distribution systems to ensure reliable
+                                        operation.</li>
+                                    <li>Troubleshoot electrical faults and perform necessary repairs to minimize
+                                        equipment downtime.</li>
+                                    <li>Inspect and maintain electrical panels, motors, control systems, and supporting
+                                        equipment.</li>
+                                    <li>Monitor electrical parameters and identify potential problems or abnormalities.
+                                    </li>
+                                    <li>Conduct routine inspections and ensure electrical equipment operates safely and
+                                        efficiently.</li>
+                                    <li>Assist in the installation, testing, and commissioning of electrical equipment
+                                        and systems.</li>
+                                    <li>Ensure electrical maintenance activities comply with safety procedures and
+                                        company standards.</li>
+                                    <li>Record maintenance activities, equipment conditions, and repair results.</li>
+                                    <li>Coordinate with the maintenance and production teams to support smooth and
+                                        continuous operations.</li>
+                                </ul>
+                                <div style="margin-top:0.8rem;">
+                                    <span class="tag">Utility Systems</span>
+                                    <span class="tag">Distribution</span>
+                                    <span class="tag">Control Systems</span>
+                                    <span class="tag">Maintenance</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Experience 1 -->
+                        <article class="exp-item" data-animate="fade-up">
+                            <div class="exp-header">
+                                <div>
+                                    <h3 class="exp-company">PT. Powerindo Prima Perkasa</h3>
+                                    <span class="exp-role">Electrical Maintenance</span>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 1rem;">
+                                    <span class="exp-date">Sep 2025 — Agu 2026</span>
+                                    <i data-lucide="chevron-down" class="exp-toggle-icon"></i>
+                                </div>
+                            </div>
+                            <div class="exp-content">
+                                <ul>
+                                    <li>Perform preventive and corrective maintenance on Injection vertical, corrugated
+                                        Fin
+                                        Forming machines, Hoist, Laser Cutting machines, Oven, and Spot Welding
+                                        equipment.
+                                    </li>
+                                    <li>Diagnose and repair electrical systems, including motors, dynamos, wiring, and
+                                        control panels.</li>
+                                    <li>Troubleshoot motor control circuits and electrical failures to reduce downtime
+                                        and
+                                        ensure production continuity.</li>
+                                    <li>Maintain and calibrate machines to achieve optimal performance and compliance
+                                        with
+                                        safety standards (K3).</li>
+                                </ul>
+                                <div style="margin-top:0.8rem;">
+                                    <span class="tag">K3</span>
+                                    <span class="tag">PLC</span>
+                                    <span class="tag">Motor Control</span>
+                                    <span class="tag">Preventive</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Experience 2 -->
+                        <article class="exp-item" data-animate="fade-up">
+                            <div class="exp-header">
+                                <div>
+                                    <h3 class="exp-company">PT. Multi Arta Sekawan, PT</h3>
+                                    <span class="exp-role">Maintenance Technician</span>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 1rem;">
+                                    <span class="exp-date">Mei 2022 — April 2025</span>
+                                    <i data-lucide="chevron-down" class="exp-toggle-icon"></i>
+                                </div>
+                            </div>
+                            <div class="exp-content">
+                                <ul>
+                                    <li>Troubleshooting crimping, injection, and extruder machines.</li>
+                                    <li>Routine maintenance of air compressors, air dryers, chillers, cooling towers,
+                                        and
+                                        electrical panels.</li>
+                                    <li>Periodic checking of electrical systems on industrial machines.</li>
+                                </ul>
+                                <div style="margin-top:0.8rem;">
+                                    <span class="tag">Injection</span>
+                                    <span class="tag">Compressor</span>
+                                    <span class="tag">Chiller</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Experience 3 -->
+                        <article class="exp-item" data-animate="fade-up">
+                            <div class="exp-header">
+                                <div>
+                                    <h3 class="exp-company">Diamas Group</h3>
+                                    <span class="exp-role">Electrical Maintenance</span>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 1rem;">
+                                    <span class="exp-date">Agu 2020 — Feb 2021</span>
+                                    <i data-lucide="chevron-down" class="exp-toggle-icon"></i>
+                                </div>
+                            </div>
+                            <div class="exp-content">
+                                <ul>
+                                    <li>Electrical maintenance and repair of Aneling and Burner machines.</li>
+                                    <li>Troubleshooting control systems and wiring panels.</li>
+                                    <li>Carrying out preventive maintenance for production efficiency, PK3.</li>
+                                </ul>
+                                <div style="margin-top:0.8rem;">
+                                    <span class="tag">Wiring</span>
+                                    <span class="tag">Control Systems</span>
+                                    <span class="tag">PK3</span>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+
+                    <!-- Education Card (Moved from sidebar to balance layout) -->
+                    <div class="card" data-animate="fade-up" id="education" style="margin-top: 2rem;">
+                        <h3 class="card-title">
+                            <i data-lucide="graduation-cap" class="icon"></i>
+                            Education
+                        </h3>
+                        <div class="edu-item">
+                            <p class="school">SMKN 8 Kota Tangerang</p>
+                            <p class="major">— Teknik Instalasi Tenaga Listrik</p>
+                        </div>
+                        <div class="edu-item" style="margin-top:1rem;">
+                            <p class="school" style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+                                Universitas Muhammadiyah Tangerang
+                                <span
+                                    style="display:inline-flex;align-items:center;gap:0.3rem;background:rgba(94,234,212,0.12);color:var(--accent);border:1px solid var(--accent);font-size:0.68rem;font-family:var(--font-mono);letter-spacing:0.08em;padding:0.15rem 0.5rem;border-radius:3px;">
+                                    <i data-lucide="circle-dot" style="width:10px;height:10px;"></i>
+                                    MAHASISWA AKTIF
+                                </span>
+                            </p>
+                            <p class="major">— Electrical Engineering</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- ===== KOLOM KANAN: SIDEBAR ===== -->
+                <aside class="sidebar" id="skills">
+
+                    <!-- Skill Level Card -->
+                    <div class="card" data-animate="fade-left">
+                        <h3 class="card-title">
+                            <i data-lucide="wrench" class="icon"></i>
+                            Skill Level
+                        </h3>
+
+                        <div class="skill-row">
+                            <span class="skill-name">Machinery Maintenance</span>
+                            <span class="text-accent" style="font-family:var(--font-mono);font-size:0.8rem;">95%</span>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="95"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-row">
+                            <span class="skill-name">Electrical Systems</span>
+                            <span class="text-accent" style="font-family:var(--font-mono);font-size:0.8rem;">92%</span>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="92"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-row">
+                            <span class="skill-name">PLC Programming</span>
+                            <span class="text-accent" style="font-family:var(--font-mono);font-size:0.8rem;">88%</span>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="88"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-row">
+                            <span class="skill-name">Hydraulic Systems</span>
+                            <span class="text-accent" style="font-family:var(--font-mono);font-size:0.8rem;">90%</span>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="90"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-row">
+                            <span class="skill-name">Wiring &amp; Repairs</span>
+                            <span class="text-accent" style="font-family:var(--font-mono);font-size:0.8rem;">94%</span>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="94"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-row">
+                            <span class="skill-name">Equipment Installation</span>
+                            <span class="text-accent" style="font-family:var(--font-mono);font-size:0.8rem;">90%</span>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="90"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-row">
+                            <span class="skill-name">Problem Solving</span>
+                            <span class="text-accent" style="font-family:var(--font-mono);font-size:0.8rem;">93%</span>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="93"></div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- About Me Card -->
+                    <div class="card" data-animate="fade-left" id="about">
+                        <h3 class="card-title">
+                            <i data-lucide="user" class="icon"></i>
+                            About Me
+                        </h3>
+                        <p class="about-text">
+                            Over 6 years of experience in maintaining and repairing production machines.
+                            Dedicated to troubleshooting &amp; ensuring optimal performance of electrical,
+                            hydraulic, and mechanical systems. Passionate about continuous learning and
+                            keeping up with the latest industrial automation technologies.
+                        </p>
+                    </div>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FEATURE GRID (Kompetensi) ==================== -->
+    <section class="section" id="competencies">
+        <div class="container">
+            <div class="section-head" data-animate="fade-up">
+                <span class="eyebrow">
+                    <i data-lucide="cpu" style="width:14px;height:14px;"></i>
+                    Technical
+                </span>
+                <h2>Core Competencies</h2>
+                <p>Key areas of technical expertise developed through years of hands-on industrial experience.</p>
+            </div>
+
+            <div class="feature-grid" data-animate="fade-up">
+                <div class="feature-cell">
+                    <span class="tag">Electrical</span>
+                    <h4>
+                        <i data-lucide="zap" style="width:18px;height:18px;color:var(--accent);"></i>
+                        Motor Control
+                    </h4>
+                    <p>Expert in motor control circuits, VFD drives, and electrical panel troubleshooting.</p>
+                </div>
+                <div class="feature-cell">
+                    <span class="tag">Automation</span>
+                    <h4>
+                        <i data-lucide="settings" style="width:18px;height:18px;color:var(--accent);"></i>
+                        PLC Systems
+                    </h4>
+                    <p>Programming and maintaining PLC-based automation systems for production lines.</p>
+                </div>
+                <div class="feature-cell">
+                    <span class="tag">Mechanical</span>
+                    <h4>
+                        <i data-lucide="cog" style="width:18px;height:18px;color:var(--accent);"></i>
+                        Hydraulics
+                    </h4>
+                    <p>Maintenance of hydraulic systems, pressure regulation, and fluid power components.</p>
+                </div>
+                <div class="feature-cell">
+                    <span class="tag">Safety</span>
+                    <h4>
+                        <i data-lucide="shield-check" style="width:18px;height:18px;color:var(--accent);"></i>
+                        K3 Compliance
+                    </h4>
+                    <p>Ensuring workplace safety standards and occupational health regulations (K3/PK3).</p>
+                </div>
+                <div class="feature-cell">
+                    <span class="tag">Diagnostics</span>
+                    <h4>
+                        <i data-lucide="search" style="width:18px;height:18px;color:var(--accent);"></i>
+                        Troubleshooting
+                    </h4>
+                    <p>Systematic approach to diagnosing faults in electrical, mechanical, and control systems.</p>
+                </div>
+                <div class="feature-cell">
+                    <span class="tag">Maintenance</span>
+                    <h4>
+                        <i data-lucide="calendar-check" style="width:18px;height:18px;color:var(--accent);"></i>
+                        Preventive
+                    </h4>
+                    <p>Scheduled maintenance programs to maximize equipment uptime and production efficiency.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================== GALLERY ============================== -->
+    <section class="section" id="gallery">
+        <div class="container">
+            <div class="section-head" data-animate="fade-up">
+                <span class="eyebrow" data-i18n="gallery_eyebrow">
+                    <i data-lucide="image" style="width:14px;height:14px;"></i>
+                    Visuals
+                </span>
+                <h2 data-i18n="gallery_title">Project Gallery</h2>
+                <p data-i18n="gallery_desc">A glimpse into my daily work, equipment maintenance, and field operations.
+                </p>
+            </div>
+
+            <div class="gallery-filters" data-animate="fade-up">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="plc">PLC & Automation</button>
+                <button class="filter-btn" data-filter="wiring">Wiring & Panel</button>
+                <button class="filter-btn" data-filter="mechanical">Mechanical</button>
+                <button class="filter-btn" data-filter="training">Training</button>
+            </div>
+            <div class="gallery-stack">
+
+                <!-- Item 1 -->
+                <div class="gallery-feature" data-category="mechanical" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/las-buttom-hidroulic.png" alt="Pengelasan Poros Bottom Hydraulic"
+                            loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item1_title">Pengelasan Poros Bottom Hydraulic</h3>
+                        <p data-i18n="gallery_item1_desc">Proses perbaikan dan pengelasan (welding) pada bagian poros
+                            (shaft) bottom hydraulic. Tindakan ini merupakan bagian dari corrective maintenance untuk
+                            mengembalikan fungsi struktural dan memastikan sistem hidrolik dapat kembali beroperasi
+                            secara optimal di bawah tekanan tinggi.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Welding</span>
+                            <span class="tag">Hydraulic System</span>
+                            <span class="tag">Corrective Repair</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="gallery-feature" data-category="mechanical" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/instal-compresor.jpeg" alt="Instalasi Air Compressor"
+                            loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item2_title">Instalasi Air Compressor</h3>
+                        <p data-i18n="gallery_item2_desc">Pemasangan dan instalasi sistem kompresor udara (Air
+                            Compressor) untuk menyuplai tekanan udara pada lini produksi pneumatik, memastikan
+                            stabilitas tekanan.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Installation</span>
+                            <span class="tag">Pneumatic</span>
+                            <span class="tag">Compressor</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="gallery-feature" data-category="plc" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/PLC-MITSUBISHI.jpeg" alt="Pemrograman PLC Mitsubishi"
+                            loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item3_title">Pemrograman PLC Mitsubishi</h3>
+                        <p data-i18n="gallery_item3_desc">Pemrograman, modifikasi, dan perawatan sistem kontrol logika
+                            terprogram (PLC) menggunakan platform Mitsubishi untuk otomasi mesin industri tingkat
+                            lanjut.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">PLC</span>
+                            <span class="tag">Mitsubishi</span>
+                            <span class="tag">Automation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="gallery-feature" data-category="plc" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/troubleshot-omron.jpeg" alt="Troubleshooting PLC Omron"
+                            loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item4_title">Troubleshooting PLC Omron</h3>
+                        <p data-i18n="gallery_item4_desc">Melakukan diagnosa masalah (troubleshooting) secara mendalam
+                            pada sistem kontrol Omron untuk mengatasi downtime mesin produksi secara cepat dan efisien.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Troubleshooting</span>
+                            <span class="tag">Omron</span>
+                            <span class="tag">Maintenance</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="gallery-feature" data-category="wiring" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/wairing.jpeg" alt="Pengkabelan (Wiring) Kontrol" loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item5_title">Pengkabelan (Wiring) Kontrol</h3>
+                        <p data-i18n="gallery_item5_desc">Instalasi jalur kabel (wiring) baru pada panel kontrol.
+                            Memastikan kerapian, keamanan arus, dan kemudahan pelacakan jalur kabel untuk maintenance di
+                            masa mendatang.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Wiring</span>
+                            <span class="tag">Panel Control</span>
+                            <span class="tag">Electrical</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="gallery-feature" data-category="training" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/training-iso.jpeg" alt="Pelatihan Standar ISO" loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item6_title">Pelatihan Standar ISO</h3>
+                        <p data-i18n="gallery_item6_desc">Mengikuti pelatihan implementasi standar ISO untuk manajemen
+                            mutu dan keselamatan kerja, memastikan operasional selalu berada dalam standar regulasi
+                            internasional.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">ISO</span>
+                            <span class="tag">Training</span>
+                            <span class="tag">Quality Assurance</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="gallery-feature" data-category="plc" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/benerin-plc.png" alt="Perbaikan Sistem PLC" loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item7_title">Perbaikan Sistem PLC</h3>
+                        <p data-i18n="gallery_item7_desc">Mendiagnosa kerusakan dan memperbaiki sistem Programmable
+                            Logic Controller pada lini perakitan untuk meminimalkan waktu jeda operasi mesin.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Repair</span>
+                            <span class="tag">PLC</span>
+                            <span class="tag">Downtime</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 8 -->
+                <div class="gallery-feature" data-category="plc" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/benerin-plc2.png" alt="Perbaikan PLC Tahap 2" loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item8_title">Perbaikan PLC Tahap 2</h3>
+                        <p data-i18n="gallery_item8_desc">Pengecekan mendalam dan perbaikan blok IO (Input/Output) pada
+                            PLC yang mengalami malfungsi.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">IO Block</span>
+                            <span class="tag">PLC</span>
+                            <span class="tag">Maintenance</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 9 -->
+                <div class="gallery-feature" data-category="wiring" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/bersihin-panel-cuting-laser.png"
+                            alt="Maintenance Panel Cutting Laser" loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item9_title">Maintenance Panel Cutting Laser</h3>
+                        <p data-i18n="gallery_item9_desc">Pembersihan dan pengecekan koneksi kabel pada panel utama
+                            mesin cutting laser untuk menghindari korsleting akibat debu industri.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Maintenance</span>
+                            <span class="tag">Laser Cutting</span>
+                            <span class="tag">Cleaning</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 10 -->
+                <div class="gallery-feature" data-category="plc" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/latihan-control-plc.png" alt="Simulasi Kontrol PLC" loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item10_title">Simulasi Kontrol PLC</h3>
+                        <p data-i18n="gallery_item10_desc">Melakukan simulasi logika diagram tangga (ladder diagram)
+                            untuk sistem kontrol mesin otomatisasi sebelum diimplementasikan secara aktual.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Simulation</span>
+                            <span class="tag">Ladder Diagram</span>
+                            <span class="tag">Automation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 11 -->
+                <div class="gallery-feature" data-category="plc" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/modifikasi-hmi-omron.png" alt="Modifikasi Tampilan HMI Omron"
+                            loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item11_title">Modifikasi Tampilan HMI Omron</h3>
+                        <p data-i18n="gallery_item11_desc">Merancang dan memodifikasi antarmuka Human Machine Interface
+                            (HMI) dari Omron untuk memudahkan operator dalam memantau parameter produksi.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">HMI</span>
+                            <span class="tag">Omron</span>
+                            <span class="tag">Interface Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 12 -->
+                <div class="gallery-feature" data-category="wiring" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/panel-cuting-laser.png" alt="Instalasi Panel Cutting Laser"
+                            loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item12_title">Instalasi Panel Cutting Laser</h3>
+                        <p data-i18n="gallery_item12_desc">Proses perakitan dan instalasi awal panel listrik khusus
+                            untuk menyuplai daya ke mesin cutting laser presisi tinggi.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Installation</span>
+                            <span class="tag">Laser Panel</span>
+                            <span class="tag">Wiring</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 13 -->
+                <div class="gallery-feature" data-category="wiring" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/panel-puncing.png" alt="Maintenance Panel Punching Machine"
+                            loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item13_title">Maintenance Panel Punching Machine</h3>
+                        <p data-i18n="gallery_item13_desc">Pemeriksaan rutin pada panel mesin punching untuk memastikan
+                            kontaktor dan relay berfungsi dengan baik tanpa delay arus.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Punching Machine</span>
+                            <span class="tag">Contactor</span>
+                            <span class="tag">Relay</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 14 -->
+                <div class="gallery-feature" data-category="wiring" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/pasang-mccb-30a.png" alt="Pemasangan MCCB 30A" loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item14_title">Pemasangan MCCB 30A</h3>
+                        <p data-i18n="gallery_item14_desc">Penggantian dan pemasangan Molded Case Circuit Breaker (MCCB)
+                            berkapasitas 30 Ampere sebagai proteksi utama beban listrik mesin.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">MCCB</span>
+                            <span class="tag">Protection</span>
+                            <span class="tag">Installation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 15 -->
+                <div class="gallery-feature" data-category="plc" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/program-mesin-pinporming.png" alt="Pemrograman Mesin Pin Forming"
+                            loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item15_title">Pemrograman Mesin Pin Forming</h3>
+                        <p data-i18n="gallery_item15_desc">Membuat program otomasi dari nol untuk mesin pembentuk pin
+                            (pin forming machine) agar bergerak presisi sesuai cetakan.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Programming</span>
+                            <span class="tag">Pin Forming</span>
+                            <span class="tag">Precision</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 16 -->
+                <div class="gallery-feature" data-category="plc" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/program-plc-mitsubishi.png"
+                            alt="Programming PLC Mitsubishi GX Works" loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item16_title">Programming PLC Mitsubishi GX Works</h3>
+                        <p data-i18n="gallery_item16_desc">Menulis logika kontrol otomasi di lingkungan GX Works untuk
+                            mengintegrasikan berbagai aktuator pada mesin lini produksi.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">GX Works</span>
+                            <span class="tag">Mitsubishi</span>
+                            <span class="tag">Actuators</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 17 -->
+                <div class="gallery-feature" data-category="plc" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/program-tia-portal.png" alt="Siemens TIA Portal Programming"
+                            loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item17_title">Siemens TIA Portal Programming</h3>
+                        <p data-i18n="gallery_item17_desc">Pengembangan kontrol cerdas menggunakan software TIA Portal
+                            (Totally Integrated Automation) untuk PLC Siemens.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">TIA Portal</span>
+                            <span class="tag">Siemens</span>
+                            <span class="tag">Integration</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 18 -->
+                <div class="gallery-feature" data-category="plc" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/program-tia-portal2.png" alt="Debugging TIA Portal" loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item18_title">Debugging TIA Portal</h3>
+                        <p data-i18n="gallery_item18_desc">Proses pemantauan secara online dan debugging program pada
+                            TIA Portal untuk menyelesaikan malfungsi gerakan lengan robot.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Debugging</span>
+                            <span class="tag">Robotics</span>
+                            <span class="tag">TIA Portal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 19 -->
+                <div class="gallery-feature" data-category="mechanical" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/seating-head-puncing2.png" alt="Setting Head Mesin Punching"
+                            loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item19_title">Setting Head Mesin Punching</h3>
+                        <p data-i18n="gallery_item19_desc">Melakukan kalibrasi mekanik pada head mesin punching agar
+                            pukulan selalu sejajar dengan titik akurasi cetakan matras.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Calibration</span>
+                            <span class="tag">Punching</span>
+                            <span class="tag">Mechanical</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 20 -->
+                <div class="gallery-feature" data-category="mechanical" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/setting-gearbox-pompa.png" alt="Setting Gearbox Pompa"
+                            loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item20_title">Setting Gearbox Pompa</h3>
+                        <p data-i18n="gallery_item20_desc">Penyelarasan dan perbaikan sistem transmisi (gearbox) pada
+                            motor pompa hidrolik agar daya dorong fluida optimal dan tidak bocor.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Gearbox</span>
+                            <span class="tag">Hydraulic Pump</span>
+                            <span class="tag">Alignment</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 21 -->
+                <div class="gallery-feature" data-category="mechanical" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/setting-head-puncing.png" alt="Instalasi Head Punching"
+                            loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item21_title">Instalasi Head Punching</h3>
+                        <p data-i18n="gallery_item21_desc">Proses pemasangan dan pengetesan blok head pada mesin
+                            punching industri secara presisi.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Installation</span>
+                            <span class="tag">Mechanical</span>
+                            <span class="tag">Punching</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 22 -->
+                <div class="gallery-feature" data-category="wiring" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/wiring-panel-penerangan.png" alt="Wiring Panel Penerangan Pabrik"
+                            loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item22_title">Wiring Panel Penerangan Pabrik</h3>
+                        <p data-i18n="gallery_item22_desc">Pemasangan sirkuit kelistrikan dan timer kontaktor pada panel
+                            utama penerangan area pabrik untuk efisiensi energi.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Lighting Panel</span>
+                            <span class="tag">Timer</span>
+                            <span class="tag">Energy Efficiency</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 23 -->
+                <div class="gallery-feature" data-category="wiring" data-animate="fade-up">
+                    <div class="gallery-image">
+                        <img src="images/portofolio/wiring-rangkaian-stardelta.png" alt="Rangkaian Motor Star-Delta"
+                            loading="lazy">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item23_title">Rangkaian Motor Star-Delta</h3>
+                        <p data-i18n="gallery_item23_desc">Merakit dan menyambungkan pengkabelan untuk starting motor 3
+                            fasa menggunakan metode star-delta guna mengurangi lonjakan arus awal.</p>
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Star-Delta</span>
+                            <span class="tag">3 Phase</span>
+                            <span class="tag">Motor Starting</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ============================ CERTIFICATES ============================== -->
+    <section class="section" id="certificates">
+        <div class="container">
+            <div class="section-head" data-animate="fade-up">
+                <span class="eyebrow" data-i18n="cert_eyebrow">
+                    <i data-lucide="award" style="width:14px;height:14px;"></i>
+                    Achievements
+                </span>
+                <h2 data-i18n="cert_title">Awards & Certificates</h2>
+                <p data-i18n="cert_desc">Recognitions received for dedication, skill, and outstanding performance.</p>
+            </div>
+
+            <div class="cert-grid" data-animate="fade-up">
+                <!-- Certificate 1 -->
+                <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="images/sertifikat/juara1-lomba-LKS.png" alt="Juara 1 Lomba LKS" loading="lazy">
+                    </div>
+                    <div class="cert-info">
+                        <h3 data-i18n="cert_1_title">Juara 1 Lomba LKS</h3>
+                        <p data-i18n="cert_1_desc">Pemenang pertama Lomba Kompetensi Siswa (LKS) tingkat provinsi,
+                            membuktikan keahlian teknis dan pemecahan masalah yang unggul.</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 2 -->
+                <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="images/sertifikat/karyawan-terbaik.png" alt="Karyawan Terbaik" loading="lazy">
+                    </div>
+                    <div class="cert-info">
+                        <h3 data-i18n="cert_2_title">Karyawan Terbaik</h3>
+                        <p data-i18n="cert_2_desc">Penghargaan sebagai karyawan terbaik berkat dedikasi, kedisiplinan,
+                            dan kontribusi maksimal dalam tim maintenance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================== CTA ================================= -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="cta-band" data-animate="fade-up">
+                <h2>Let's Work Together</h2>
+                <p>Interested in my expertise? Feel free to reach out for collaboration or job opportunities.</p>
+                <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+                    <a href="mailto:arisaripudin14@gmail.com" class="btn btn-primary">
+                        <i data-lucide="mail" style="width:16px;height:16px;"></i>
+                        Email Me
+                    </a>
+                    <a href="https://www.linkedin.com/in/ari-saripudin-61a068353?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+                        target="_blank" class="btn btn-outline">
+                        <i data-lucide="linkedin" style="width:16px;height:16px;"></i>
+                        LinkedIn
+                    </a>
+                    <a href="tel:085918750849" class="btn btn-outline">
+                        <i data-lucide="phone" style="width:16px;height:16px;"></i>
+                        Call Me
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================ FOOTER ================================ -->
+    <footer class="footer" id="footer">
+        <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+            <span>&copy; 2026 Ari Saripudin. All rights reserved.</span>
+            <div class="socials">
+                <a href="mailto:arisaripudin14@gmail.com" aria-label="Email">
+                    <i data-lucide="mail" style="width:18px;height:18px;"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/ari-saripudin-61a068353?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+                    target="_blank" aria-label="LinkedIn">
+                    <i data-lucide="linkedin" style="width:18px;height:18px;"></i>
+                </a>
+                <a href="tel:085918750849" aria-label="Phone">
+                    <i data-lucide="phone" style="width:18px;height:18px;"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================= BACK TO TOP ============================== -->
+    <a href="#hero" class="back-to-top" id="back-to-top" aria-label="Back to Top">
+        <i data-lucide="arrow-up" style="width:24px;height:24px;"></i>
+    </a>
+
+    <script src="script.js?v=2"></script>
+
+</body>
+
+</html>
